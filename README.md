@@ -4,7 +4,7 @@ aboutme
 
 An interactive, Stark-HUD-inspired personal developer portfolio built as a single-page web application (`index.html`), showcasing my projects, technical skills, certifications, and goals.
 
-🔗 **Live Portfolio:** [https://asthachauhan16.github.io/](https://asthachauhan16.github.io/)
+🔗 **Live Portfolio:** https://agent-6b1e9e83fd5e--incandescent-moonbeam-acddd3.netlify.app/
 
 ---
 
